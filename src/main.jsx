@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { Activity, CalendarDays, ChartNoAxesCombined, Check, CircleUserRound, ClipboardList, Dumbbell, HeartPulse, Home, LogOut, Plus, ShieldCheck, Timer, Utensils, X, ChevronRight, Zap, Footprints, Trophy } from 'lucide-react';
 import { isSupabaseConfigured, supabase } from './supabase';
 import './style.css';
+import hinckleyBadge from '../hinckley-badge.JPG';
 
 const nav = [['Today', Home], ['Training', Dumbbell], ['Nutrition', Utensils], ['Recovery', HeartPulse], ['Performance', ChartNoAxesCombined]];
 const today = () => new Date().toISOString().slice(0, 10);
@@ -29,7 +30,22 @@ function Auth({ onAuth }) {
   return <div className="auth-wrap"><div className="auth-card"><Brand/><p className="eyebrow">PLAYER PERFORMANCE PLATFORM</p><h1>{mode==='login'?'Welcome back.':'Create your account.'}</h1><p className="muted">Your training, recovery and match data. All in one place.</p><form onSubmit={submit} className="stack">{mode==='signup'&&<label>Full name<input value={name} onChange={e=>setName(e.target.value)} required placeholder="Your name"/></label>}<label>Email address<input type="email" value={email} onChange={e=>setEmail(e.target.value)} required placeholder="you@example.com"/></label><label>Password<input type="password" value={password} onChange={e=>setPassword(e.target.value)} required minLength={6} placeholder="At least 6 characters"/></label><button className="primary full" disabled={busy}>{busy?'Please wait…':mode==='login'?'Log in':'Create account'}</button></form>{message&&<p className="notice">{message}</p>}<button className="text-button" onClick={()=>{setMode(mode==='login'?'signup':'login');setMessage('')}}>{mode==='login'?'New to Rugby OS? Create an account':'Already registered? Log in'}</button><p className="tiny"><ShieldCheck size={13}/> Your account is protected by Supabase authentication.</p></div></div>;
 }
 
-function Brand(){return <div className="brand"><div className="brand-mark"><img src="/hinckley-badge.JPG" alt="Hinckley RFC" style={{width:"100%",height:"100%",objectFit:"contain",borderRadius:"50%"}}/></div><div><strong>RUGBY <em>IS</em></strong><small>HINCKLEY RFC · FOUNDED 1893</small></div></div>}
+function Brand() {
+  return (
+    <div className="brand">
+      <img
+        src={hinckleyBadge}
+        alt="Hinckley RFC"
+        className="hinckley-crest"
+      />
+      <div className="brand-copy">
+        <small>HINCKLEY R.F.C.</small>
+        <strong>RUGBY <em>IS</em></strong>
+        <span>BUILD · PERFORM · RECOVER</span>
+      </div>
+    </div>
+  );
+}
 
 
 function App(){

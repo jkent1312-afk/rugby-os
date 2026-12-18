@@ -100,3 +100,537 @@ textarea {
 a {
   color: var(--gold) !important;
 }
+
+
+
+/* =========================================
+   HINCKLEY RFC — RUGBY IS PREMIUM THEME
+   ========================================= */
+
+:root {
+  --green: #16833b;
+  --green-bright: #16833b;
+  --gold: #ffc928;
+  --club-white: #ffffff;
+  --bg: #f5f4f0;
+  --panel: #ffffff;
+  --panel2: #f0efeb;
+  --card: #ffffff;
+  --line: #deddd8;
+  --text: #111111;
+  --muted: #666666;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body {
+  background: #f5f4f0 !important;
+  color: #111111 !important;
+}
+
+.app-shell {
+  background: #f5f4f0 !important;
+  color: #111111 !important;
+}
+
+/* BRAND HEADER */
+
+.topbar {
+  background: #080808;
+  color: white;
+  border-bottom: 3px solid var(--gold);
+  position: relative;
+  overflow: hidden;
+}
+
+.topbar::after {
+  content: "";
+  position: absolute;
+  right: -30px;
+  top: -50px;
+  width: 75px;
+  height: 180px;
+  background: var(--gold);
+  transform: rotate(35deg);
+  opacity: .95;
+  pointer-events: none;
+}
+
+.brand {
+  gap: 15px;
+  align-items: center;
+}
+
+.hinckley-crest {
+  width: 75px;
+  height: 85px;
+  object-fit: contain;
+  background: white;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand-copy small {
+  color: white !important;
+  font-size: 10px !important;
+  letter-spacing: .19em;
+}
+
+.brand-copy strong {
+  color: white !important;
+  font-size: 27px !important;
+  letter-spacing: .02em;
+}
+
+.brand-copy em {
+  color: var(--gold) !important;
+  font-style: normal;
+}
+
+.brand-copy span {
+  color: white;
+  font-size: 9px;
+  letter-spacing: .16em;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  background: #080808 !important;
+  border-right: 3px solid var(--gold) !important;
+}
+
+.sidebar .brand {
+  margin-bottom: 35px;
+}
+
+.sidebar .brand-copy strong {
+  font-size: 19px !important;
+}
+
+.nav-item {
+  color: #dddddd !important;
+}
+
+.nav-item.active,
+.nav-item:hover {
+  background: var(--gold) !important;
+  color: #080808 !important;
+}
+
+.side-label {
+  color: var(--gold) !important;
+}
+
+.avatar {
+  background: var(--gold) !important;
+  color: #080808 !important;
+}
+
+/* MAIN DASHBOARD */
+
+.main {
+  background: #f5f4f0 !important;
+}
+
+.top-right {
+  color: #ffffff !important;
+}
+
+.live-dot {
+  background: var(--gold) !important;
+  box-shadow: 0 0 10px #ffc92877 !important;
+}
+
+.welcome {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 27px;
+  margin-top: 22px;
+  border-bottom: 4px solid var(--gold);
+}
+
+.welcome h1,
+.page-title h1 {
+  color: #101010 !important;
+}
+
+.eyebrow {
+  color: #777777 !important;
+}
+
+.muted {
+  color: #666666 !important;
+}
+
+/* CARDS */
+
+.panel,
+.metric,
+.training-intro {
+  background: #ffffff !important;
+  border: 1px solid #deddd8 !important;
+  box-shadow: 0 3px 12px #0000000a;
+  border-radius: 13px;
+}
+
+.panel h2,
+.panel h3 {
+  color: #111111 !important;
+}
+
+.metric {
+  border-top: 4px solid var(--gold) !important;
+}
+
+.metric span,
+.metric small {
+  color: #666666 !important;
+}
+
+.metric strong {
+  color: #080808 !important;
+}
+
+/* WEEKLY TRAINING */
+
+.week-row {
+  border-bottom: 1px solid #e5e5e5 !important;
+}
+
+.week-row b {
+  color: #111111 !important;
+  background: var(--gold);
+  border-radius: 7px;
+  padding: 9px 6px;
+  text-align: center;
+}
+
+.week-row strong {
+  color: #111111 !important;
+}
+
+.week-row small {
+  color: #666666 !important;
+}
+
+.week-row.highlight {
+  background: #fff5d6 !important;
+}
+
+.today-callout {
+  background: #fff5d6 !important;
+  border: 1px solid var(--gold) !important;
+}
+
+.today-callout b {
+  color: #111111 !important;
+}
+
+.today-callout small {
+  color: #666666 !important;
+}
+
+/* TRAINING CENTRE */
+
+.schedule-card {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 1px solid #dddddd !important;
+  box-shadow: 0 2px 7px #00000008;
+}
+
+.schedule-card strong {
+  color: #111111 !important;
+}
+
+.schedule-card small {
+  color: #666666 !important;
+}
+
+.schedule-top b {
+  color: #111111 !important;
+  background: var(--gold);
+  padding: 6px 9px;
+  border-radius: 5px;
+}
+
+.schedule-card.chosen {
+  border: 2px solid var(--gold) !important;
+  background: #fff9e9 !important;
+}
+
+.training-intro p,
+.session-load {
+  color: #555555 !important;
+}
+
+.session-load {
+  background: #f4f2ed !important;
+}
+
+.exercise-item {
+  border-color: #dddddd !important;
+}
+
+.exercise-item b {
+  color: #111111 !important;
+}
+
+.exercise-number {
+  color: #b88700 !important;
+}
+
+.workon {
+  background: #f5f4f0 !important;
+  border-color: #dddddd !important;
+}
+
+.workon b {
+  color: #111111 !important;
+}
+
+.workon span {
+  color: #987000 !important;
+}
+
+.rest-note {
+  color: #555555 !important;
+}
+
+/* BUTTONS */
+
+.primary,
+.start-workout {
+  background: var(--gold) !important;
+  color: #080808 !important;
+  border: 1px solid #e5ae00 !important;
+  font-weight: 700;
+}
+
+.primary:hover {
+  background: #ffda60 !important;
+}
+
+.secondary {
+  background: #111111 !important;
+  color: var(--gold) !important;
+  border: 1px solid #111111 !important;
+}
+
+.text-link {
+  color: #986e00 !important;
+}
+
+.pill {
+  background: #fff2c4 !important;
+  color: #795900 !important;
+  border: 1px solid var(--gold) !important;
+}
+
+/* INPUTS */
+
+input,
+select,
+textarea,
+.form-grid input:not([type=range]),
+.stack input,
+.stack textarea {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 1px solid #cccccc !important;
+}
+
+input[type=range] {
+  accent-color: #dba800 !important;
+}
+
+label {
+  color: #333333 !important;
+}
+
+.range-value {
+  color: #987000 !important;
+}
+
+/* NUTRITION & RECOVERY */
+
+.nutrition-row {
+  border-color: #e5e5e5 !important;
+}
+
+.nutrition-row b {
+  color: #111111 !important;
+}
+
+.nutrition-row p {
+  color: #666666 !important;
+}
+
+.icon-tile {
+  background: #fff1bd !important;
+  color: #111111 !important;
+}
+
+.muted-icon {
+  color: #987000 !important;
+}
+
+/* AUTHENTICATION */
+
+.auth-wrap,
+.setup {
+  background: #080808 !important;
+}
+
+.auth-card,
+.setup-card {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 2px solid var(--gold) !important;
+}
+
+.auth-card h1,
+.setup-card h1 {
+  color: #111111 !important;
+}
+
+.auth-card .muted,
+.setup-card p {
+  color: #555555 !important;
+}
+
+.auth-card label {
+  color: #222222 !important;
+}
+
+.auth-card input {
+  background: #ffffff !important;
+  color: #111111 !important;
+}
+
+.text-button {
+  color: #987000 !important;
+}
+
+.notice {
+  color: #16833b !important;
+}
+
+/* MODALS */
+
+.modal {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 2px solid var(--gold) !important;
+}
+
+.modal h2,
+.modal b {
+  color: #111111 !important;
+}
+
+.exercise-log {
+  background: #f5f4f0 !important;
+  border-color: #dddddd !important;
+}
+
+.close {
+  background: #111111 !important;
+  color: white !important;
+}
+
+/* FOOTER */
+
+footer {
+  color: #666666 !important;
+}
+
+footer span {
+  color: #b88700 !important;
+}
+
+/* IPHONE NAVIGATION */
+
+.mobile-nav {
+  background: #080808 !important;
+  border-top: 2px solid var(--gold) !important;
+}
+
+.mobile-nav button {
+  color: #ffffff !important;
+}
+
+.mobile-nav button.selected {
+  color: var(--gold) !important;
+}
+
+/* MOBILE HEADER */
+
+@media(max-width:650px) {
+  .topbar {
+    background: #080808 !important;
+    margin: 0 -17px;
+    padding: 0 17px;
+  }
+
+  .mobile-brand .brand {
+    gap: 9px;
+  }
+
+  .mobile-brand .hinckley-crest {
+    width: 43px;
+    height: 47px;
+  }
+
+  .mobile-brand .brand-copy strong {
+    font-size: 18px !important;
+  }
+
+  .mobile-brand .brand-copy small {
+    font-size: 7px !important;
+  }
+
+  .mobile-brand .brand-copy span {
+    font-size: 6px;
+  }
+
+  .welcome {
+    margin-top: 17px;
+    padding: 21px 16px;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .panel {
+    background: #ffffff !important;
+  }
+
+  .content-grid > .panel:nth-child(2) {
+    order: -1;
+  }
+
+  .schedule-card {
+    min-height: 125px;
+  }
+
+  .mobile-nav {
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-nav small {
+    font-size: 10px;
+  }
+
+  .auth-card {
+    padding: 24px;
+  }
+}

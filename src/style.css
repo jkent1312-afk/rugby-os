@@ -25,3 +25,78 @@
 .workout-modal{max-height:92vh}.exercise-log{border:1px solid var(--line);background:#0c140e;border-radius:9px;padding:13px}.exercise-log>b{display:block;font-size:12px;margin-bottom:11px}.exercise-log .form-grid{gap:9px}.exercise-log label{font-size:10px}.exercise-log input{padding:9px!important;min-width:0}
 @media(max-width:950px){.schedule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.training-intro{display:block;padding:17px}.week-select{margin-top:15px}.schedule-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.schedule-card{min-height:125px;padding:11px}.workon-grid{grid-template-columns:1fr}.today-callout{align-items:flex-start;flex-wrap:wrap}.today-callout>div{flex-basis:calc(100% - 90px)}.today-callout .text-link{margin-left:auto}}
+
+
+/* HINCKLEY RFC - RUGBY IS THEME */
+
+:root {
+  --green: #16833b;
+  --green-bright: #25a94f;
+  --gold: #f2c94c;
+  --club-white: #ffffff;
+  --bg: #101a13;
+  --card: #1b2b20;
+  --text: #ffffff;
+  --muted: #c5d2c7;
+}
+
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+.sidebar,
+.card,
+.schedule-card,
+.session-panel,
+.workout-modal {
+  background: var(--card) !important;
+  border-color: #41664a !important;
+}
+
+button {
+  transition: 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+button.primary,
+.start-workout,
+.week-row-button.chosen {
+  background: var(--green-bright) !important;
+  color: white !important;
+}
+
+h1, h2, h3, strong {
+  color: #ffffff !important;
+}
+
+label,
+small,
+.muted {
+  color: var(--muted) !important;
+}
+
+.schedule-card.chosen {
+  border: 2px solid var(--gold) !important;
+}
+
+.badge,
+.md-label {
+  background: var(--gold) !important;
+  color: #172016 !important;
+}
+
+input,
+select,
+textarea {
+  background: #24372a !important;
+  color: white !important;
+  border-color: #52765a !important;
+}
+
+a {
+  color: var(--gold) !important;
+}

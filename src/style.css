@@ -719,3 +719,33 @@ footer span {
   }
 }
 
+
+
+/* FIX IPHONE HEADER AND SAFE AREA */
+
+@media (max-width: 650px) {
+  .topbar {
+    height: calc(125px + env(safe-area-inset-top)) !important;
+    min-height: calc(125px + env(safe-area-inset-top)) !important;
+    padding-top: calc(12px + env(safe-area-inset-top)) !important;
+    align-items: center !important;
+  }
+
+  .mobile-brand {
+    margin-top: 12px !important;
+  }
+
+  .mobile-brand .hinckley-crest {
+    width: 76px !important;
+    height: 76px !important;
+  }
+
+  .main {
+    padding-bottom: 115px !important;
+  }
+
+  .mobile-nav {
+    padding-bottom: calc(12px + env(safe-area-inset-bottom)) !important;
+  }
+}
+

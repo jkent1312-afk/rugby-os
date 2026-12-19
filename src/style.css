@@ -826,3 +826,61 @@ footer span {
   }
 }
 
+
+/* HINCKLEY MOBILE LAYOUT - FINAL TUNING */
+
+@media (max-width: 650px) {
+
+  /* Compact club header */
+  .topbar {
+    height: calc(105px + env(safe-area-inset-top)) !important;
+    min-height: calc(105px + env(safe-area-inset-top)) !important;
+  }
+
+  .mobile-brand {
+    margin-top: 0 !important;
+  }
+
+  .mobile-brand .hinckley-crest {
+    width: 66px !important;
+    height: 72px !important;
+  }
+
+  .mobile-brand .brand-copy strong {
+    font-size: 25px !important;
+  }
+
+  /* Welcome panel */
+  .welcome {
+    padding: 25px 17px !important;
+    margin: 16px 0 12px !important;
+  }
+
+  .welcome h1 {
+    font-size: clamp(25px, 7vw, 32px) !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+  }
+
+  .welcome .muted {
+    font-size: 14px !important;
+  }
+
+  /* Tighter dashboard spacing */
+  .metric-grid {
+    margin-bottom: 12px !important;
+  }
+
+  .metric {
+    padding: 15px 13px !important;
+  }
+
+  .metric strong {
+    font-size: 25px !important;
+  }
+
+  .panel {
+    margin-bottom: 13px !important;
+  }
+}
+

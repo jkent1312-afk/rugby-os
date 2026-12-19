@@ -749,3 +749,80 @@ footer span {
   }
 }
 
+
+/* HINCKLEY RFC DASHBOARD REFINEMENT */
+
+@media (max-width: 650px) {
+  .welcome {
+    padding: 30px 20px !important;
+    background: #fff !important;
+    border-radius: 22px !important;
+    margin: 22px 0 16px !important;
+    border-bottom: 6px solid #ffc928 !important;
+  }
+
+  .welcome h1 {
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+  }
+
+  .metric-grid {
+    gap: 12px !important;
+  }
+
+  .metric {
+    background: #fff !important;
+    border: 1px solid #deded9 !important;
+    border-top: 7px solid #ffc928 !important;
+    border-radius: 19px !important;
+    padding: 20px 16px !important;
+    box-shadow: 0 4px 15px #0000000c;
+  }
+
+  .metric strong {
+    font-size: 29px !important;
+    color: #080808 !important;
+  }
+
+  .panel {
+    background: #fff !important;
+    border: 1px solid #deded9 !important;
+    border-radius: 21px !important;
+    padding: 22px 18px !important;
+    color: #111 !important;
+  }
+
+  .panel h2,
+  .panel b,
+  .week-row strong {
+    color: #111 !important;
+  }
+
+  .week-row {
+    padding: 15px 0 !important;
+  }
+
+  .week-row > b {
+    background: #ffc928;
+    color: #080808 !important;
+    padding: 15px 10px;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  .week-row small {
+    color: #686868 !important;
+  }
+
+  .today-callout {
+    background: #fff4d3 !important;
+    border: 2px solid #ffc928 !important;
+    border-radius: 16px !important;
+    padding: 17px !important;
+  }
+
+  .today-callout b {
+    color: #111 !important;
+  }
+}
+
